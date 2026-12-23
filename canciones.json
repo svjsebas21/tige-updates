@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "mensaje": "Nueva canción y dedicatoria",
+  "canciones": [
+    {
+      "id": "recuerdo_1",
+      "titulo": "Canción 1",
+      "artista": "Artista",
+      "url": "https://raw.githubusercontent.com/svjsebas21/tige-updates/main/cancion1.mp3",
+      "dedicatoria": "Dedicatoria actualizada desde GitHub"
+    }
+  ]
+}

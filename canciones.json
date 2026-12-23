@@ -4,10 +4,10 @@
   "canciones": [
     {
       "id": "recuerdo_1",
-      "titulo": "Canción 1",
-      "artista": "Artista",
+      "titulo": "Mentiras piadosas",
+      "artista": "Dillom",
       "url": "https://raw.githubusercontent.com/svjsebas21/tige-updates/main/cancion1.mp3",
-      "dedicatoria": "Dedicatoria actualizada desde GitHub"
+      "dedicatoria": "Te amo mucho"
     }
   ]
 }
